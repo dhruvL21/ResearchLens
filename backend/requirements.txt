@@ -1,1 +1,17 @@
-# Python dependencies
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+pydantic
+
+langchain
+langchain-openai
+langchain-community
+langchain-text-splitters
+langgraph
+
+faiss-cpu
+pypdf
+
+pytest
+httpx
