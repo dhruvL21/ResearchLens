@@ -1,0 +1,18 @@
+Principles and Applications of Quantum Computing:
+
+Core Fundamentals:
+Quantum computing harnesses the fundamental principles of quantum mechanics—primarily superposition, entanglement, and quantum interference—to perform calculations exponentially faster than classical Turing machines for specific problem classes.
+
+Qubits and Quantum Superposition:
+Unlike classical bits that represent either 0 or 1, quantum bits (qubits) exist in a coherent linear superposition state |psi> = a|0> + b|1>, where |a|^2 + |b|^2 = 1. Entanglement allows pairs or groups of qubits to be correlated such that the quantum state of each qubit cannot be described independently of the state of the others.
+
+Quantum Supremacy and Advantage:
+Quantum supremacy refers to the empirical demonstration of a programmable quantum device outperforming the world's most powerful classical supercomputers on a well-defined computational benchmark.
+
+Applications & Domains:
+1. Cryptography: Shor's algorithm demonstrates polynomial-time factorization of large integers, posing a threat to RSA encryption and driving adoption of post-quantum cryptography (PQC).
+2. Quantum Simulation: Simulating complex molecular structures for battery materials and room-temperature superconductors using the Variational Quantum Eigensolver (VQE).
+3. Quantum Optimization: Quantum Approximate Optimization Algorithm (QAOA) for logistics, portfolio optimization, and route planning.
+
+Current Challenges:
+Noisy Intermediate-Scale Quantum (NISQ) devices suffer from quantum decoherence and gate infidelities. Fault-tolerant quantum computing requires quantum error correction (QEC) with physical qubit-to-logical qubit ratios exceeding 1000:1.

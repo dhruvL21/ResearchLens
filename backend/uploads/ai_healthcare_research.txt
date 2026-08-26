@@ -1,0 +1,2 @@
+Artificial Intelligence in Healthcare:
+AI algorithms, particularly deep learning models, are revolutionizing medical diagnosis. Convolutional Neural Networks (CNNs) are widely used for analyzing radiological images, such as X-rays and MRIs, achieving diagnostic accuracy comparable to expert radiologists. Natural Language Processing (NLP) enables the extraction of actionable insights from unstructured electronic health records (EHRs), assisting clinicians in personalized treatment planning.
